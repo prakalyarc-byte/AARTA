@@ -90,7 +90,40 @@ The bundled benchmark is **simulated**. Detection rate is recall over scenario-l
 
 ## Screenshots
 
-Screenshots are not included yet. Add genuine local dashboard captures here when available; no mock screenshots are presented as application output.
+These genuine dashboard captures use the bundled simulated SQL injection scenario against `127.0.0.1`. Real tools and external services were disabled during capture; the findings and benchmark values shown are fixture data, not live scan results. All seven full-size screenshots are included in [`screenshots/`](screenshots/).
+
+<details>
+<summary>Open the dashboard screenshot gallery</summary>
+
+### Overview
+
+![AARTA dashboard overview and safe default configuration](screenshots/01-overview.png)
+
+### Run configuration
+
+![Sample scenario configuration targeting loopback](screenshots/02-run-configuration.png)
+
+### Findings
+
+![Simulated findings, severity assessment, and evidence gaps](screenshots/03-findings.png)
+
+### Attack chain
+
+![Scenario-defined attack chain with confidence and ordered steps](screenshots/04-attack-chains.png)
+
+### Validation results
+
+![Validation outcomes gated by confidence and safe execution settings](screenshots/05-validation-results.png)
+
+### Analytics
+
+![Assessment analytics and simulated benchmark comparison](screenshots/06-analytics.png)
+
+### Reports
+
+![JSON and PDF report downloads with a JSON preview](screenshots/07-report-downloads.png)
+
+</details>
 
 ## Limitations
 
